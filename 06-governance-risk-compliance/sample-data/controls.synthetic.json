@@ -1,0 +1,168 @@
+{
+  "dataset": "Fictional evidence-review demonstration; reference examples are illustrative and not an authoritative crosswalk.",
+  "objectives": [
+    {
+      "id": "AUTH",
+      "title": "Authentication monitoring",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.15"
+      },
+      "links": [
+        {
+          "evidence_id": "E-01",
+          "relationship": "direct",
+          "rationale": "Demo: failed-login records provides direct support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "PRIV",
+      "title": "Privileged activity logging",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.2"
+      },
+      "links": [
+        {
+          "evidence_id": "E-02",
+          "relationship": "direct",
+          "rationale": "Demo: privileged command records provides direct support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "LOG",
+      "title": "Audit log collection",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.AE-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.15"
+      },
+      "links": [
+        {
+          "evidence_id": "E-03",
+          "relationship": "direct",
+          "rationale": "Demo: sample log collection record provides direct support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "NET",
+      "title": "Network exposure monitoring",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-7",
+        "CIS Controls v8": "4.8",
+        "ISO/IEC 27001:2022": "A.8.9"
+      },
+      "links": [
+        {
+          "evidence_id": "E-04",
+          "relationship": "indirect",
+          "rationale": "Demo: port-change alert provides indirect support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "CAP",
+      "title": "Capacity monitoring",
+      "framework_refs": {
+        "NIST CSF v1.1": "PR.DS-4",
+        "CIS Controls v8": "illustrative: capacity review",
+        "ISO/IEC 27001:2022": "A.8.6"
+      },
+      "links": [
+        {
+          "evidence_id": "E-05",
+          "relationship": "indirect",
+          "rationale": "Demo: storage threshold alert provides indirect support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "CONF",
+      "title": "Configuration review",
+      "framework_refs": {
+        "NIST CSF v1.1": "PR.IP-1",
+        "CIS Controls v8": "4.1",
+        "ISO/IEC 27001:2022": "A.8.9"
+      },
+      "links": [
+        {
+          "evidence_id": "E-06",
+          "relationship": "direct",
+          "rationale": "Demo: unreviewed configuration assessment provides direct support for the narrowly defined objective."
+        }
+      ]
+    },
+    {
+      "id": "IR",
+      "title": "Incident response procedure review",
+      "framework_refs": {
+        "NIST CSF v1.1": "illustrative: response planning",
+        "CIS Controls v8": "illustrative: incident response",
+        "ISO/IEC 27001:2022": "illustrative: incident management"
+      },
+      "links": [
+        {
+          "evidence_id": "E-07",
+          "relationship": "direct",
+          "rationale": "Demo: stale tabletop review provides direct support for the narrowly defined objective."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-01",
+      "description": "Fictional failed-login records",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-02",
+      "description": "Fictional privileged command records",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-03",
+      "description": "Fictional sample log collection record",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-04",
+      "description": "Fictional port-change alert",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-05",
+      "description": "Fictional storage threshold alert",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-06",
+      "description": "Fictional unreviewed configuration assessment",
+      "state": "pending",
+      "observed_on": "2026-11-15",
+      "valid_through": "2027-01-31"
+    },
+    {
+      "id": "E-07",
+      "description": "Fictional stale tabletop review",
+      "state": "accepted",
+      "observed_on": "2026-11-15",
+      "valid_through": "2026-12-01"
+    }
+  ]
+}

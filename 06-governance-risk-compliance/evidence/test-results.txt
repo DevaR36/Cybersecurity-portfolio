@@ -1,0 +1,35 @@
+Command: python -m unittest discover -s tests -v
+Python 3.13.5
+Development environment execution; not user laptop.
+
+test_bad_relation (test_assess_controls.TestControls.test_bad_relation) ... ok
+test_bad_state (test_assess_controls.TestControls.test_bad_state) ... ok
+test_blank_rationale (test_assess_controls.TestControls.test_blank_rationale) ... ok
+test_cli (test_assess_controls.TestControls.test_cli) ... ok
+test_cli_bad_json (test_assess_controls.TestControls.test_cli_bad_json) ... ok
+test_cli_overwrite (test_assess_controls.TestControls.test_cli_overwrite) ... ok
+test_counts (test_assess_controls.TestControls.test_counts) ... ok
+test_direct (test_assess_controls.TestControls.test_direct) ... ok
+test_direct_over_indirect (test_assess_controls.TestControls.test_direct_over_indirect) ... ok
+test_duplicate_evidence (test_assess_controls.TestControls.test_duplicate_evidence) ... ok
+test_duplicate_link (test_assess_controls.TestControls.test_duplicate_link) ... ok
+test_duplicate_objective (test_assess_controls.TestControls.test_duplicate_objective) ... ok
+test_empty_objectives (test_assess_controls.TestControls.test_empty_objectives) ... ok
+test_expired (test_assess_controls.TestControls.test_expired) ... ok
+test_expiry_inclusive (test_assess_controls.TestControls.test_expiry_inclusive) ... ok
+test_future_evidence (test_assess_controls.TestControls.test_future_evidence) ... ok
+test_indirect (test_assess_controls.TestControls.test_indirect) ... ok
+test_invalid_date (test_assess_controls.TestControls.test_invalid_date) ... ok
+test_mapping_count (test_assess_controls.TestControls.test_mapping_count) ... ok
+test_missing_framework (test_assess_controls.TestControls.test_missing_framework) ... ok
+test_no_compliance_claim (test_assess_controls.TestControls.test_no_compliance_claim) ... ok
+test_no_links (test_assess_controls.TestControls.test_no_links) ... ok
+test_pending (test_assess_controls.TestControls.test_pending) ... ok
+test_rejected (test_assess_controls.TestControls.test_rejected) ... ok
+test_reversed_dates (test_assess_controls.TestControls.test_reversed_dates) ... ok
+test_unknown_evidence (test_assess_controls.TestControls.test_unknown_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.030s
+
+OK

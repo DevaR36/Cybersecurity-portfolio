@@ -1,0 +1,111 @@
+{
+  "as_of": "2026-12-08",
+  "objective_count": 7,
+  "counts": {
+    "supported": 3,
+    "partial": 2,
+    "gap": 2
+  },
+  "mapping_reference_count": 21,
+  "objectives": [
+    {
+      "id": "AUTH",
+      "title": "Authentication monitoring",
+      "status": "supported",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.15"
+      },
+      "evidence_notes": [
+        "E-01: current direct evidence"
+      ],
+      "next_action": "Review scope and operating effectiveness separately"
+    },
+    {
+      "id": "CAP",
+      "title": "Capacity monitoring",
+      "status": "partial",
+      "framework_refs": {
+        "NIST CSF v1.1": "PR.DS-4",
+        "CIS Controls v8": "illustrative: capacity review",
+        "ISO/IEC 27001:2022": "A.8.6"
+      },
+      "evidence_notes": [
+        "E-05: current indirect evidence"
+      ],
+      "next_action": "Collect direct evidence"
+    },
+    {
+      "id": "CONF",
+      "title": "Configuration review",
+      "status": "gap",
+      "framework_refs": {
+        "NIST CSF v1.1": "PR.IP-1",
+        "CIS Controls v8": "4.1",
+        "ISO/IEC 27001:2022": "A.8.9"
+      },
+      "evidence_notes": [
+        "E-06: pending"
+      ],
+      "next_action": "Obtain current accepted evidence"
+    },
+    {
+      "id": "IR",
+      "title": "Incident response procedure review",
+      "status": "gap",
+      "framework_refs": {
+        "NIST CSF v1.1": "illustrative: response planning",
+        "CIS Controls v8": "illustrative: incident response",
+        "ISO/IEC 27001:2022": "illustrative: incident management"
+      },
+      "evidence_notes": [
+        "E-07: expired"
+      ],
+      "next_action": "Obtain current accepted evidence"
+    },
+    {
+      "id": "LOG",
+      "title": "Audit log collection",
+      "status": "supported",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.AE-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.15"
+      },
+      "evidence_notes": [
+        "E-03: current direct evidence"
+      ],
+      "next_action": "Review scope and operating effectiveness separately"
+    },
+    {
+      "id": "NET",
+      "title": "Network exposure monitoring",
+      "status": "partial",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-7",
+        "CIS Controls v8": "4.8",
+        "ISO/IEC 27001:2022": "A.8.9"
+      },
+      "evidence_notes": [
+        "E-04: current indirect evidence"
+      ],
+      "next_action": "Collect direct evidence"
+    },
+    {
+      "id": "PRIV",
+      "title": "Privileged activity logging",
+      "status": "supported",
+      "framework_refs": {
+        "NIST CSF v1.1": "DE.CM-3",
+        "CIS Controls v8": "8.2",
+        "ISO/IEC 27001:2022": "A.8.2"
+      },
+      "evidence_notes": [
+        "E-02: current direct evidence"
+      ],
+      "next_action": "Review scope and operating effectiveness separately"
+    }
+  ],
+  "disclaimer": "Evidence support only; not certification, compliance percentage, or an effectiveness opinion."
+}
