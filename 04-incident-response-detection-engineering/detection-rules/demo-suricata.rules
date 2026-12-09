@@ -1,0 +1,2 @@
+# Illustrative only; not tested in Suricata and not the original capstone rule.
+alert http any any -> any any (msg:"PORTFOLIO synthetic HTTP marker"; flow:established,to_server; http.uri; content:"/portfolio-healthcheck"; sid:1000291; rev:1;)

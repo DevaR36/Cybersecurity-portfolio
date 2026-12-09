@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "reasons": [],
+  "baseline_alerts": 51,
+  "candidate_alerts": 164,
+  "net_change": 113,
+  "retained_baseline_alerts": 51,
+  "baseline_retention_percent": 100.0,
+  "missing_baseline_alerts": 0,
+  "unexpected_noncustom_alerts": 0,
+  "custom_signature": "1:1000291",
+  "custom_alerts": 113,
+  "minimum_custom_alerts": 113,
+  "baseline_without_packet_number": 0,
+  "candidate_without_packet_number": 6,
+  "baseline_by_signature": {
+    "1:9000000": 9,
+    "1:9000001": 9,
+    "1:9000002": 9,
+    "1:9000003": 8,
+    "1:9000004": 8,
+    "1:9000005": 8
+  },
+  "candidate_by_signature": {
+    "1:1000291": 113,
+    "1:9000000": 9,
+    "1:9000001": 9,
+    "1:9000002": 9,
+    "1:9000003": 8,
+    "1:9000004": 8,
+    "1:9000005": 8
+  },
+  "missing_by_signature": {},
+  "unexpected_by_signature": {},
+  "identity_fields": [
+    "gid",
+    "signature_id",
+    "rev",
+    "timestamp_utc",
+    "src_ip",
+    "src_port",
+    "dest_ip",
+    "dest_port",
+    "proto",
+    "pcap_cnt"
+  ],
+  "limitation": "Alert matching only; not a measure of attack detection accuracy, false-positive rate, or confirmed incidents. Missing packet numbers reduce identity precision.",
+  "ignored_non_alert_events": {
+    "baseline": 0,
+    "candidate": 0
+  }
+}

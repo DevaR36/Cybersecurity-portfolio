@@ -1,0 +1,9 @@
+<!-- Illustrative only; not tested in Wazuh and not the original capstone rule. -->
+<group name="portfolio_demo,">
+  <rule id="110030" level="8">
+    <decoded_as>json</decoded_as>
+    <field name="event_type">^alert$</field>
+    <field name="alert.signature_id">^1000291$</field>
+    <description>Portfolio synthetic Suricata marker alert</description>
+  </rule>
+</group>

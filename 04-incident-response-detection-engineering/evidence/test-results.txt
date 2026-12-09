@@ -1,0 +1,34 @@
+test_bad_json_line (test_validate_detections.DetectionTests.test_bad_json_line) ... ok
+test_basic_pass (test_validate_detections.DetectionTests.test_basic_pass) ... ok
+test_cli_missing_file (test_validate_detections.DetectionTests.test_cli_missing_file) ... ok
+test_cli_pass_and_output (test_validate_detections.DetectionTests.test_cli_pass_and_output) ... ok
+test_cli_regression (test_validate_detections.DetectionTests.test_cli_regression) ... ok
+test_custom_baseline_collision (test_validate_detections.DetectionTests.test_custom_baseline_collision) ... ok
+test_duplicate_baseline (test_validate_detections.DetectionTests.test_duplicate_baseline) ... ok
+test_duplicate_preserved (test_validate_detections.DetectionTests.test_duplicate_preserved) ... ok
+test_empty_baseline (test_validate_detections.DetectionTests.test_empty_baseline) ... ok
+test_extra_noncustom (test_validate_detections.DetectionTests.test_extra_noncustom) ... ok
+test_flow_id_ignored (test_validate_detections.DetectionTests.test_flow_id_ignored) ... ok
+test_gid_distinction (test_validate_detections.DetectionTests.test_gid_distinction) ... ok
+test_invalid_ip (test_validate_detections.DetectionTests.test_invalid_ip) ... ok
+test_invalid_minimum (test_validate_detections.DetectionTests.test_invalid_minimum) ... ok
+test_invalid_port (test_validate_detections.DetectionTests.test_invalid_port) ... ok
+test_invalid_sid (test_validate_detections.DetectionTests.test_invalid_sid) ... ok
+test_malformed_alert (test_validate_detections.DetectionTests.test_malformed_alert) ... ok
+test_minimum_custom (test_validate_detections.DetectionTests.test_minimum_custom) ... ok
+test_missing_baseline (test_validate_detections.DetectionTests.test_missing_baseline) ... ok
+test_missing_event_type (test_validate_detections.DetectionTests.test_missing_event_type) ... ok
+test_missing_packet_count (test_validate_detections.DetectionTests.test_missing_packet_count) ... ok
+test_naive_timestamp_rejected (test_validate_detections.DetectionTests.test_naive_timestamp_rejected) ... ok
+test_no_custom (test_validate_detections.DetectionTests.test_no_custom) ... ok
+test_packet_count_mismatch (test_validate_detections.DetectionTests.test_packet_count_mismatch) ... ok
+test_read_ignores_non_alerts (test_validate_detections.DetectionTests.test_read_ignores_non_alerts) ... ok
+test_revision_changed (test_validate_detections.DetectionTests.test_revision_changed) ... ok
+test_same_count_regression (test_validate_detections.DetectionTests.test_same_count_regression) ... ok
+test_signature_text_ignored (test_validate_detections.DetectionTests.test_signature_text_ignored) ... ok
+test_timezone_normalization (test_validate_detections.DetectionTests.test_timezone_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.009s
+
+OK
