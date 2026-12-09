@@ -1,8 +1,14 @@
+![Incident Response & Detection Engineering banner](assets/banner.svg)
+
 # Incident Response & Detection Engineering
 
 **Portfolio project 04 · Deva Singh Rasaputra**
 
 An evidence-driven network incident investigation and an offline Python regression validator for Suricata alert exports. This project combines a retrospective of an authorized internship lab with a separate AI-assisted portfolio extension that uses fictional data.
+
+[← Back to Cybersecurity Portfolio](../README.md) · [View code](scripts/validate_detections.py) · [View tests](tests/test_validate_detections.py)
+
+---
 
 ## Results at a glance
 

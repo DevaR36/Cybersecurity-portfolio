@@ -1,8 +1,14 @@
+![Security Logging & SIEM Engineering banner](assets/banner.svg)
+
 # Security Logging & SIEM Engineering
 
 **Portfolio project 05 · Deva Singh Rasaputra**
 
 A laboratory case study in centralized telemetry, SIEM troubleshooting, log normalization and source-to-alert reconciliation, accompanied by a standalone Python demonstration built with AI assistance. The original internship work and the new synthetic demonstration are distinct.
+
+[← Back to Cybersecurity Portfolio](../README.md) · [View code](scripts/reconcile_logs.py) · [View tests](tests/test_reconcile_logs.py)
+
+---
 
 ## Project overview
 

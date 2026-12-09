@@ -1,7 +1,13 @@
+![Governance, Risk & Compliance banner](assets/banner.svg)
+
 # Governance, Risk & Compliance (GRC)
 **Portfolio project 06 · Deva Singh Rasaputra**
 
 A case study of security monitoring evidence, cross-framework control mapping and residual-risk reasoning, paired with an AI-assisted offline Python evidence-review utility.
+
+[← Back to Cybersecurity Portfolio](../README.md) · [View code](scripts/assess_controls.py) · [View tests](tests/test_assess_controls.py)
+
+---
 
 ## Historical laboratory case study
 The foundation is EncryptEdge Labs Task 26 (CSA-GOV-L-026-04, November 2026). The work used Wazuh 4.14.8, Docker, Ubuntu, Python and Excel in an authorized lab. Seven observed detection rules were selected and mapped across NIST CSF v1.1, CIS Controls v8 and ISO/IEC 27001:2022 Annex A. The built-in NIST SP 800-53 dashboard separately showed 23 compliance-related alerts. A dashboard association is not an independent audit finding.

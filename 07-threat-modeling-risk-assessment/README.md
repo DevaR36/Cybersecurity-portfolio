@@ -1,7 +1,13 @@
+![Threat Modeling & Risk Assessment banner](assets/banner.svg)
+
 # Threat Modeling & Risk Assessment
 **Portfolio project 07 · Deva Singh Rasaputra**
 
 A fictional e-commerce threat-modeling case study and AI-assisted offline Python risk-register analyzer. The historical exercise used OWASP Threat Dragon, STRIDE, MITRE ATT&CK Navigator, Wireshark, Excel and Python.
+
+[← Back to Cybersecurity Portfolio](../README.md) · [View code](scripts/score_risks.py) · [View tests](tests/test_score_risks.py)
+
+---
 
 ## Historical laboratory results
 Task 25 (CSA-THREAT_INTEL-P-025-05, November 2026) modeled five components, four bidirectional data flows, one trust boundary and six hypothetical STRIDE threats. The later asset inventory included six entries, including an external customer actor and assumed admin/support accounts. Eleven asset–threat scenarios were mapped to eight ATT&CK techniques and assessed with a 5×5 qualitative likelihood-impact matrix. Fifteen mitigations were proposed for five high-priority scenarios.
