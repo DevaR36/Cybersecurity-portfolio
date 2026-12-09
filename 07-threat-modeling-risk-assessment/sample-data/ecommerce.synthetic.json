@@ -1,0 +1,311 @@
+{
+  "dataset": "Fictional demonstration inspired by historical task aggregate counts; not the original threat register.",
+  "assets": [
+    {
+      "id": "A01",
+      "name": "Web application",
+      "boundary": "internal"
+    },
+    {
+      "id": "A02",
+      "name": "Authentication service",
+      "boundary": "internal"
+    },
+    {
+      "id": "A03",
+      "name": "Customer and orders database",
+      "boundary": "internal"
+    },
+    {
+      "id": "A04",
+      "name": "External payment provider",
+      "boundary": "external"
+    },
+    {
+      "id": "A05",
+      "name": "Customer actor",
+      "boundary": "external"
+    },
+    {
+      "id": "A06",
+      "name": "Admin/support accounts",
+      "boundary": "assumed"
+    }
+  ],
+  "risks": [
+    {
+      "id": "R01",
+      "asset_id": "A01",
+      "title": "Public application exploitation",
+      "stride": "Tampering",
+      "attack": "T1190",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 3,
+        "impact": 5
+      },
+      "mitigations": [
+        {
+          "id": "R01-M1",
+          "action": "Secure code review",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R01-M2",
+          "action": "Parameterized data access",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R01-M3",
+          "action": "Vulnerability remediation verification",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        }
+      ],
+      "target": {
+        "likelihood": 2,
+        "impact": 5,
+        "assumption": "Illustrative target assumes planned safeguards work; implementation and effectiveness unverified."
+      }
+    },
+    {
+      "id": "R02",
+      "asset_id": "A02",
+      "title": "Valid account abuse",
+      "stride": "Spoofing",
+      "attack": "T1078",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 3,
+        "impact": 5
+      },
+      "mitigations": [
+        {
+          "id": "R02-M1",
+          "action": "Require MFA",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R02-M2",
+          "action": "Restrict account privileges",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R02-M3",
+          "action": "Review authentication alerts",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        }
+      ],
+      "target": {
+        "likelihood": 2,
+        "impact": 5,
+        "assumption": "Illustrative target assumes planned safeguards work; implementation and effectiveness unverified."
+      }
+    },
+    {
+      "id": "R03",
+      "asset_id": "A06",
+      "title": "Administrator phishing",
+      "stride": "Spoofing",
+      "attack": "T1566",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 3,
+        "impact": 5
+      },
+      "mitigations": [
+        {
+          "id": "R03-M1",
+          "action": "Phishing-resistant MFA",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R03-M2",
+          "action": "Awareness exercises",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R03-M3",
+          "action": "Review suspicious login reports",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        }
+      ],
+      "target": {
+        "likelihood": 2,
+        "impact": 5,
+        "assumption": "Illustrative target assumes planned safeguards work; implementation and effectiveness unverified."
+      }
+    },
+    {
+      "id": "R04",
+      "asset_id": "A03",
+      "title": "Unauthorized record modification",
+      "stride": "Tampering",
+      "attack": "T1078",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 3,
+        "impact": 4
+      },
+      "mitigations": [
+        {
+          "id": "R04-M1",
+          "action": "Least-privilege database access",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R04-M2",
+          "action": "Review audit trails",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R04-M3",
+          "action": "Test record restoration",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        }
+      ],
+      "target": {
+        "likelihood": 2,
+        "impact": 4,
+        "assumption": "Illustrative target assumes planned safeguards work; implementation and effectiveness unverified."
+      }
+    },
+    {
+      "id": "R05",
+      "asset_id": "A04",
+      "title": "Third-party checkout disruption",
+      "stride": "Denial of Service",
+      "attack": "T1190",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 2,
+        "impact": 5
+      },
+      "mitigations": [
+        {
+          "id": "R05-M1",
+          "action": "Vendor assurance review",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R05-M2",
+          "action": "Define contingency procedures",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        },
+        {
+          "id": "R05-M3",
+          "action": "Monitor transaction health",
+          "owner": "Illustrative security team",
+          "state": "proposed"
+        }
+      ],
+      "target": {
+        "likelihood": 1,
+        "impact": 5,
+        "assumption": "Illustrative target assumes planned safeguards work; implementation and effectiveness unverified."
+      }
+    },
+    {
+      "id": "R06",
+      "asset_id": "A01",
+      "title": "Service discovery",
+      "stride": "Information Disclosure",
+      "attack": "T1046",
+      "evidence_scope": "separate_illustration",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 3,
+        "impact": 3
+      },
+      "mitigations": []
+    },
+    {
+      "id": "R07",
+      "asset_id": "A01",
+      "title": "Public surface reconnaissance",
+      "stride": "Information Disclosure",
+      "attack": "T1595",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 2,
+        "impact": 3
+      },
+      "mitigations": []
+    },
+    {
+      "id": "R08",
+      "asset_id": "A02",
+      "title": "Credential information phishing",
+      "stride": "Spoofing",
+      "attack": "T1598",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 2,
+        "impact": 4
+      },
+      "mitigations": []
+    },
+    {
+      "id": "R09",
+      "asset_id": "A03",
+      "title": "Host information exposure",
+      "stride": "Information Disclosure",
+      "attack": "T1082",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 2,
+        "impact": 3
+      },
+      "mitigations": []
+    },
+    {
+      "id": "R10",
+      "asset_id": "A01",
+      "title": "Network connection discovery",
+      "stride": "Information Disclosure",
+      "attack": "T1049",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 2,
+        "impact": 3
+      },
+      "mitigations": []
+    },
+    {
+      "id": "R11",
+      "asset_id": "A05",
+      "title": "Limited customer impersonation exposure",
+      "stride": "Spoofing",
+      "attack": "T1078",
+      "evidence_scope": "hypothetical",
+      "rationale": "Fictional analyst assumption for the demonstration; not measured likelihood or loss.",
+      "inherent": {
+        "likelihood": 1,
+        "impact": 3
+      },
+      "mitigations": []
+    }
+  ]
+}

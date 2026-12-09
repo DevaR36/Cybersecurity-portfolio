@@ -1,0 +1,2 @@
+# Fictional data
+This asset/threat register is newly constructed for the supplemental utility. It preserves the report's aggregate risk counts and number of mitigation actions, not its exact scenario identifiers, mappings, scores or treatment wording. All assumptions, owners and target scores are fictional; no mitigation is marked verified. The separate-illustration label does not imply an attack on the fictional model.
