@@ -1,0 +1,42 @@
+test_cli_normalization_and_overwrite_guard (test_reconcile_logs.FileAndCLITests.test_cli_normalization_and_overwrite_guard) ... ERROR: output must not overwrite an input
+ok
+test_cli_synthetic (test_reconcile_logs.FileAndCLITests.test_cli_synthetic) ... ok
+test_duplicate_json_key (test_reconcile_logs.FileAndCLITests.test_duplicate_json_key) ... ok
+test_invalid_json (test_reconcile_logs.FileAndCLITests.test_invalid_json) ... ok
+test_nonfinite_json (test_reconcile_logs.FileAndCLITests.test_nonfinite_json) ... ok
+test_array (test_reconcile_logs.NormalizationTests.test_array) ... ok
+test_duplicate_source (test_reconcile_logs.NormalizationTests.test_duplicate_source) ... ok
+test_empty_source (test_reconcile_logs.NormalizationTests.test_empty_source) ... ok
+test_failed_admin_excluded (test_reconcile_logs.NormalizationTests.test_failed_admin_excluded) ... ok
+test_idempotent (test_reconcile_logs.NormalizationTests.test_idempotent) ... ok
+test_invalid_id (test_reconcile_logs.NormalizationTests.test_invalid_id) ... ok
+test_invalid_ip (test_reconcile_logs.NormalizationTests.test_invalid_ip) ... ok
+test_ipv6 (test_reconcile_logs.NormalizationTests.test_ipv6) ... ok
+test_missing_field (test_reconcile_logs.NormalizationTests.test_missing_field) ... ok
+test_missing_parameters (test_reconcile_logs.NormalizationTests.test_missing_parameters) ... ok
+test_naive_time (test_reconcile_logs.NormalizationTests.test_naive_time) ... ok
+test_null (test_reconcile_logs.NormalizationTests.test_null) ... ok
+test_object (test_reconcile_logs.NormalizationTests.test_object) ... ok
+test_rule_bool (test_reconcile_logs.NormalizationTests.test_rule_bool) ... ok
+test_rule_numeric (test_reconcile_logs.NormalizationTests.test_rule_numeric) ... ok
+test_string_preserved (test_reconcile_logs.NormalizationTests.test_string_preserved) ... ok
+test_success_excluded (test_reconcile_logs.NormalizationTests.test_success_excluded) ... ok
+test_utc (test_reconcile_logs.NormalizationTests.test_utc) ... ok
+test_alert_payload_mismatch (test_reconcile_logs.ReconciliationTests.test_alert_payload_mismatch) ... ok
+test_duplicate_alert (test_reconcile_logs.ReconciliationTests.test_duplicate_alert) ... ok
+test_duplicate_index (test_reconcile_logs.ReconciliationTests.test_duplicate_index) ... ok
+test_equal_counts_regression (test_reconcile_logs.ReconciliationTests.test_equal_counts_regression) ... ok
+test_missing_alert (test_reconcile_logs.ReconciliationTests.test_missing_alert) ... ok
+test_missing_index (test_reconcile_logs.ReconciliationTests.test_missing_index) ... ok
+test_other_rule_ignored (test_reconcile_logs.ReconciliationTests.test_other_rule_ignored) ... ok
+test_pass (test_reconcile_logs.ReconciliationTests.test_pass) ... ok
+test_payload_mismatch (test_reconcile_logs.ReconciliationTests.test_payload_mismatch) ... ok
+test_unexpected_index (test_reconcile_logs.ReconciliationTests.test_unexpected_index) ... ok
+test_unexpected_target_alert (test_reconcile_logs.ReconciliationTests.test_unexpected_target_alert) ... ok
+test_zero_expected (test_reconcile_logs.ReconciliationTests.test_zero_expected) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 2.730s
+
+OK
+Normalized 1 records to [temporary test output]

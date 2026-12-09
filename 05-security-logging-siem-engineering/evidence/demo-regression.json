@@ -1,0 +1,40 @@
+{
+  "status": "FAIL",
+  "target_rule_id": "110026",
+  "source_records": 2541,
+  "expected_failed_logins": 132,
+  "other_rule_alerts_ignored": 0,
+  "index": {
+    "expected_records": 2541,
+    "observed_records": 2541,
+    "matched_unique_records": 2541,
+    "coverage_percent": 100.0,
+    "missing_ids": [],
+    "unexpected_ids": [],
+    "duplicate_excess_by_id": {},
+    "mismatched_ids": [],
+    "status": "PASS"
+  },
+  "alerts": {
+    "expected_records": 132,
+    "observed_records": 132,
+    "matched_unique_records": 131,
+    "coverage_percent": 99.2424,
+    "missing_ids": [
+      "demo-00132"
+    ],
+    "unexpected_ids": [],
+    "duplicate_excess_by_id": {
+      "demo-00001": 1
+    },
+    "mismatched_ids": [],
+    "status": "FAIL"
+  },
+  "replay_candidates": {
+    "index_missing_ids": [],
+    "alert_missing_ids": [
+      "demo-00132"
+    ]
+  },
+  "scope": "Offline export comparison; no replay or network requests performed."
+}
